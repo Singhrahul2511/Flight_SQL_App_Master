@@ -1,0 +1,14 @@
+# Virtual environment
+venv/
+.env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VS Code settings
+.vscode/
+
+# macOS or system files
+.DS_Store
+Thumbs.db
